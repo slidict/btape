@@ -32,6 +32,8 @@ It is a small, VHS-inspired Ruby CLI. Ferrum controls Chromium and captures
 PNG frames, and a pure-Ruby encoder produces the GIF. It does not require
 Playwright, Selenium, ffmpeg, or an external service.
 
+**Slides:** [Demo GIFs you never record by hand](https://slidict.io/slides/269)
+
 Tapes are written by hand, or asked of a language model running on the same
 machine: `btape generate` describes the language to LM Studio, Ollama or
 anything else speaking their API, and holds the answer to the parser before
